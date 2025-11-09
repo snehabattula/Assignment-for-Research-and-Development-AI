@@ -1,0 +1,7 @@
+Fitted Parameters:
+Theta (degrees): 28.118620
+M: 0.02139006
+X: 54.900197
+
+LaTeX Submission Equation:
+\left(t*\cos(28.118620) - e^{0.02139006\left|t\right|}\cdot\sin(0.3t)\sin(28.118620) + 54.900197, 42 + t*\sin(28.118620) + e^{0.02139006\left|t\right|}\cdot\sin(0.3t)\cos(28.118620)\right)
